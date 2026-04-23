@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1020397055436",
+    "project_id": "otp-login-app-8bb23",
+    "storage_bucket": "otp-login-app-8bb23.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020397055436:android:e79f049c8dfc63147c0169",
+        "android_client_info": {
+          "package_name": "com.mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAoRZvkPzWdwHK_S2gdqwKMowf2TeZEZfI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
